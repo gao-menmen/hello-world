@@ -1,18 +1,78 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="zh-CN">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-  <title>my-first-website</title>
-  <LINK href="styles.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hello World 🌍</title>
+  <link href="styles.css" rel="stylesheet" type="text/css">
 </head>
 
 <body>
 
-<img src="https://octodex.github.com/images/daftpunktocat-thomas.gif" id="octocat" alt="octocat-gif" />
+  <div class="stars"></div>
 
-<!-- Change this code here by copy and pasting your template on line 15 -->
-<p>Welcome to your first GitHub Pages website!</p>
+  <header class="hero">
+    <img src="https://octodex.github.com/images/daftpunktocat-thomas.gif" id="octocat" alt="octocat-gif" />
+    <h1 class="title">Hello, World! <span class="wave">👋</span></h1>
+    <p class="subtitle">欢迎来到我的 GitHub Pages 主页</p>
+    <a href="https://github.com" class="btn" target="_blank">探索 GitHub →</a>
+  </header>
+
+  <section class="cards">
+    <div class="card">
+      <div class="card-icon">🚀</div>
+      <h2>开始旅程</h2>
+      <p>每一行代码都是一次新的冒险。从 Hello World 到改变世界，从这里出发。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">💡</div>
+      <h2>发挥创意</h2>
+      <p>代码是画笔，世界是画布。用技术表达你独特的想法和创造力。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🤝</div>
+      <h2>开源协作</h2>
+      <p>GitHub 连接着数百万开发者，一起构建更美好的数字未来。</p>
+    </div>
+  </section>
+
+  <section class="skills">
+    <h2 class="section-title">技能进度</h2>
+    <div class="skill-bar">
+      <span class="skill-label">HTML</span>
+      <div class="bar"><div class="fill" style="width:90%">90%</div></div>
+    </div>
+    <div class="skill-bar">
+      <span class="skill-label">CSS</span>
+      <div class="bar"><div class="fill" style="width:75%">75%</div></div>
+    </div>
+    <div class="skill-bar">
+      <span class="skill-label">JavaScript</span>
+      <div class="bar"><div class="fill" style="width:60%">60%</div></div>
+    </div>
+    <div class="skill-bar">
+      <span class="skill-label">Git</span>
+      <div class="bar"><div class="fill" style="width:80%">80%</div></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>用 ❤️ 构建于 GitHub Pages · <a href="https://pages.github.com" target="_blank">了解更多</a></p>
+  </footer>
+
+  <script>
+    // 生成星空背景
+    const starsContainer = document.querySelector('.stars');
+    for (let i = 0; i < 80; i++) {
+      const star = document.createElement('div');
+      star.className = 'star';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.top = Math.random() * 100 + '%';
+      star.style.animationDelay = Math.random() * 3 + 's';
+      star.style.width = star.style.height = (Math.random() * 3 + 1) + 'px';
+      starsContainer.appendChild(star);
+    }
+  </script>
 
 </body>
 </html>
