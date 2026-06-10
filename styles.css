@@ -162,7 +162,7 @@ body {
   line-height: 1.6;
   width: auto;
   margin: 0;
-  font: 0.9rem/1.6 "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+  font-family: "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
 }
 
 /* ===== 技能区域 ===== */
@@ -219,7 +219,7 @@ body {
 }
 
 @keyframes growBar {
-  from { width: 0 !important; }
+  from { width: 0; }
 }
 
 /* ===== Footer ===== */
